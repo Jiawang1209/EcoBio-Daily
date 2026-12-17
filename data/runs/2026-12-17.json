@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-17",
+  "started_at": "2026-12-17T04:43:53.454285+00:00",
+  "completed_at": "2026-12-17T04:45:08.793425+00:00",
+  "duration_seconds": 75.339,
+  "stages": {
+    "fetch_total": {
+      "total": 469,
+      "sources": [
+        {
+          "id": "bioarxiv_ecology",
+          "count": 30
+        },
+        {
+          "id": "bioarxiv_microbiology",
+          "count": 30
+        },
+        {
+          "id": "nature_ecology",
+          "count": 8
+        },
+        {
+          "id": "nature_isme",
+          "count": 8
+        },
+        {
+          "id": "nature_microbiology",
+          "count": 8
+        },
+        {
+          "id": "nature_communications",
+          "count": 8
+        },
+        {
+          "id": "openalex_soil_micro",
+          "count": 50
+        },
+        {
+          "id": "europe_pmc_soil_micro",
+          "count": 0,
+          "error": "Server error '503 ' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22soil+microbiome%22+OR+%22soil+microbial+community%22+OR+%22soil+bacterial+community%22+OR+%22soil+fungal+c"
+        },
+        {
+          "id": "pubmed_soil_micro",
+          "count": 50
+        },
+        {
+          "id": "crossref_ecology_letters",
+          "count": 28
+        },
+        {
+          "id": "crossref_global_change_biology",
+          "count": 29
+        },
+        {
+          "id": "crossref_soil_biology_biochemistry",
+          "count": 30
+        },
+        {
+          "id": "crossref_applied_soil_ecology",
+          "count": 30
+        },
+        {
+          "id": "crossref_fems_microbiology_ecology",
+          "count": 30
+        },
+        {
+          "id": "crossref_biology_fertility_soils",
+          "count": 30
+        },
+        {
+          "id": "crossref_agriculture_ecosystems_environment",
+          "count": 30
+        },
+        {
+          "id": "crossref_microbiome",
+          "count": 30
+        },
+        {
+          "id": "crossref_trends_microbiology",
+          "count": 20
+        },
+        {
+          "id": "crossref_trends_ecology_evolution",
+          "count": 20
+        }
+      ]
+    },
+    "date_window": {
+      "in_count": 469,
+      "out_count": 88
+    },
+    "url_dedup": {
+      "in_count": 88,
+      "out_count": 88
+    },
+    "intra_day_doi_dedup": {
+      "in_count": 88,
+      "out_count": 88
+    },
+    "cross_day_doi_dedup": {
+      "in_count": 88,
+      "out_count": 85,
+      "prior_seen_count": 1037
+    },
+    "keyword_score": {
+      "in_count": 85,
+      "above_threshold": 16
+    },
+    "llm_relevance": {
+      "candidates": 13,
+      "kept": 5,
+      "backfilled": 2,
+      "fallback_used": false
+    },
+    "build_digest": {
+      "sections": 3,
+      "items": 5,
+      "highlights": 3
+    },
+    "llm_brief": {
+      "ok": 0,
+      "failed": 3
+    },
+    "llm_grounding": {
+      "passed": 0,
+      "failed": 0,
+      "errored": 0,
+      "repaired": 0
+    },
+    "output": {
+      "zh": "2026/12/ecobio_digest_1d_2026-12-17_zh.md",
+      "en": "2026/12/ecobio_digest_1d_2026-12-17_en.md"
+    }
+  }
+}
