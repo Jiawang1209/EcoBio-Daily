@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-23",
+  "started_at": "2026-12-23T04:52:12.357171+00:00",
+  "completed_at": "2026-12-23T04:53:16.316415+00:00",
+  "duration_seconds": 63.959,
+  "stages": {
+    "fetch_total": {
+      "total": 503,
+      "sources": [
+        {
+          "id": "bioarxiv_ecology",
+          "count": 30
+        },
+        {
+          "id": "bioarxiv_microbiology",
+          "count": 30
+        },
+        {
+          "id": "nature_ecology",
+          "count": 8
+        },
+        {
+          "id": "nature_isme",
+          "count": 8
+        },
+        {
+          "id": "nature_microbiology",
+          "count": 0
+        },
+        {
+          "id": "nature_communications",
+          "count": 0
+        },
+        {
+          "id": "openalex_soil_micro",
+          "count": 50
+        },
+        {
+          "id": "europe_pmc_soil_micro",
+          "count": 50
+        },
+        {
+          "id": "pubmed_soil_micro",
+          "count": 50
+        },
+        {
+          "id": "crossref_ecology_letters",
+          "count": 28
+        },
+        {
+          "id": "crossref_global_change_biology",
+          "count": 29
+        },
+        {
+          "id": "crossref_soil_biology_biochemistry",
+          "count": 30
+        },
+        {
+          "id": "crossref_applied_soil_ecology",
+          "count": 30
+        },
+        {
+          "id": "crossref_fems_microbiology_ecology",
+          "count": 30
+        },
+        {
+          "id": "crossref_biology_fertility_soils",
+          "count": 30
+        },
+        {
+          "id": "crossref_agriculture_ecosystems_environment",
+          "count": 30
+        },
+        {
+          "id": "crossref_microbiome",
+          "count": 30
+        },
+        {
+          "id": "crossref_trends_microbiology",
+          "count": 20
+        },
+        {
+          "id": "crossref_trends_ecology_evolution",
+          "count": 20
+        }
+      ]
+    },
+    "date_window": {
+      "in_count": 503,
+      "out_count": 68
+    },
+    "url_dedup": {
+      "in_count": 68,
+      "out_count": 66
+    },
+    "intra_day_doi_dedup": {
+      "in_count": 66,
+      "out_count": 57
+    },
+    "cross_day_doi_dedup": {
+      "in_count": 57,
+      "out_count": 56,
+      "prior_seen_count": 1048
+    },
+    "keyword_score": {
+      "in_count": 56,
+      "above_threshold": 16
+    },
+    "llm_relevance": {
+      "candidates": 9,
+      "kept": 9,
+      "fallback_used": true
+    },
+    "build_digest": {
+      "sections": 2,
+      "items": 8,
+      "highlights": 3
+    },
+    "llm_brief": {
+      "ok": 0,
+      "failed": 2
+    },
+    "llm_grounding": {
+      "passed": 0,
+      "failed": 0,
+      "errored": 0,
+      "repaired": 0
+    },
+    "output": {
+      "zh": "2026/12/ecobio_digest_1d_2026-12-23_zh.md",
+      "en": "2026/12/ecobio_digest_1d_2026-12-23_en.md"
+    }
+  }
+}
